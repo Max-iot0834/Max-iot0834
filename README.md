@@ -1,4 +1,4 @@
-# Systèmes embarqués · Edge AI · Spatial
+# Systèmes embarqués · Edge AI · Iot - sécurité firmware 
 
 Je conçois des architectures qui font de l’IA **sur le terrain**, pas dans le cloud —  
 de la carte au firmware jusqu’à l’inférence temps réel.
@@ -9,7 +9,9 @@ de la carte au firmware jusqu’à l’inférence temps réel.
 
 ## 🚧 En ce moment
 
-............:)
+Cybersécurité & firmware
+Reprogrammation et durcissement de BIOS/UEFI, sécurisation des firmwares embarqués
+(BIOS/UEFI, Secure Boot, ESP32, STM32)
 
 
 **Edge AI & vision**  
